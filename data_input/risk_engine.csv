@@ -1,0 +1,4 @@
+﻿Location,Rainfall,Slope,Vegetation,Past_Landslide,Risk_Score,Risk_Level
+Zone-1,180,35,40,1,74.6,High
+Zone-2,95,20,70,0,30,Low
+Zone-3,230,45,30,1,99.6,High
